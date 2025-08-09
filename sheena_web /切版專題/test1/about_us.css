@@ -1,0 +1,316 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+body {
+  font-family: Noto Serif TC, sans-serif;
+  margin: 0;              /* 改成 0，不要 auto */
+  background: #FFFDF5;
+  /* overflow-x: hidden; */
+}
+
+.container {
+  max-width: 1296px;
+  margin: 0 auto;
+  padding: 0 20px; /* 加左右內距 */
+}
+
+.header{
+	height: 124px;
+	/* background: #CF18; */
+	background: #FFFDF5;
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;	
+	
+
+}
+.header_container{
+	display: flex;
+	justify-content: flex-start;
+	align-items: center;
+	flex-wrap: wrap;	
+}
+.pic_serch{width: 24px; height: 24px;}
+.logo{
+	margin-right: 36px;
+}
+.serch{
+	display: flex;
+	justify-content: space-between;
+	width: 276px;
+	border: 1px solid #DEE2E6; 
+	background: white;
+	border-radius: 100px;
+	padding:12px 20px 12px 20px;
+	
+	/* 文字樣式 */
+	font-weight: 700;
+	line-height: 28px;
+	letter-spacing: 0.8px;
+	color: #ADB5BD;
+	
+}
+
+.menu_container{
+	 display: flex; 
+	 justify-content:space-between;
+	 align-items: center;
+	 width: 524px;
+ } 
+
+ .info{
+	font-weight: 700;
+	line-height: 19.2px; 
+	letter-spacing: 1.6px;
+
+}
+.tags{
+	display: flex; 
+	justify-content: start;
+	gap: 20px;
+	
+}
+
+.tags a{
+	padding: 8px 20px 8px 20px;
+	color:  #343A40;        
+	text-decoration: none;     /* 去掉底線 */
+	
+}
+.tags a:hover{
+	color:#569573;
+}
+
+.button a{ 
+	color: white;
+	text-decoration: none;
+	background-color: #569573;
+	display: block;
+	border-radius: 100px;
+	padding: 16px 20px 16px 20px;
+}
+
+.banner img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 80px;
+}
+
+/* 麵包屑 */
+
+.breadcrumb{
+	display: flex;
+	justify-content: flex-start;
+	padding: 12px 0px;
+	gap: 6px;
+	margin-bottom: 20px;
+	font-weight: 600;
+	line-height: 24px; 
+	letter-spacing: 0.8px;
+}
+
+.breadcrumb a{
+	color:  #343A40;        
+	text-decoration: none;     /* 去掉底線 */
+}
+.breadcrumb a:hover {
+	color:   #569573;    
+}
+	/* 關於我們 Vivre */
+.about_title{color: #343A40;
+	font-size: 40px;
+	font-weight: 900;
+	line-height: 48px;
+	letter-spacing: 4px;
+	margin-bottom: 80px;
+}
+
+.about_section{
+	margin-bottom: 60px;
+	display: flex;
+	justify-content: center;
+	gap: 24px;
+	
+
+}
+
+.about_img {
+	width: 636px;
+	height: 390px;
+	border-radius: 8px;
+	background: url(img/card-img1.png)  no-repeat;
+
+}
+.about_text{
+	width: 636px;
+	padding: 0px 40px;
+}
+
+.about_text h1{
+	color:  #212529;
+	font-size: 32px;
+	font-weight: 700;
+	line-height: 38.4px;
+	letter-spacing: 3.2px;
+	margin-bottom: 12px;
+	}
+
+.about_text p{
+color: #6C757D;
+font-weight: 600;
+line-height: 24px;
+letter-spacing: 0.8px;
+margin-bottom: 36px;
+}
+
+.about_text h3{
+color:#212529;
+font-weight: 700;
+line-height: 28px; 
+letter-spacing: 0.8px;
+margin-bottom: 12px;}
+
+.about_text li{
+margin-bottom: 8px;
+position: relative;
+padding-left: 1.2em;
+}
+
+.about_text li::before {
+  content: '';
+  position: absolute;
+  top: 45%;
+  left: 0;
+  width: 4px;
+  height: 4px;
+  background-color: #6C757D;
+  border-radius: 50%;
+}
+
+.about_text a{
+text-decoration: none;     /* 去掉底線 */
+color:#6C757D;
+font-weight: 600;
+line-height: 24px;
+letter-spacing: 0.8px;
+}
+
+.about_text a:hover{
+color:	#343A40;
+}
+
+/* 關於我們 風格特色*/
+
+.character_section{
+	margin-bottom: 80px;
+	display: flex;
+	justify-content: center;
+	gap: 24px;
+}
+.character_img{
+	width: 636px;
+	height: 390px;
+	border-radius: 8px;
+	background: url(img/card-img2.png)  no-repeat;
+}
+.character_text{
+	width: 636px;
+	padding: 0px 40px;
+}
+.character_text h3{
+color:#212529;
+font-weight: 700;
+line-height: 28px; 
+letter-spacing: 0.8px;
+margin-bottom: 36px;
+font-size: 32px;}
+
+
+.character_text p{
+	color: #6C757D;
+font-weight: 600;
+line-height: 24px;
+letter-spacing: 0.8px;
+margin-bottom: 36px;
+}
+/* 大事記 */
+
+.history_container{
+  max-width: 100%;
+  height: auto;
+  background: #FFFBE5;
+}
+
+.history_section{
+  max-width: 1234px;
+  margin: 0 auto;
+  padding-top: 80px;
+  padding-bottom: 80px;
+  display: flex;
+  justify-content: center;
+  align-items:between;
+}
+.history_title h2{
+color:  #343A40;
+font-size: 32px;
+font-weight: 900;
+line-height: 38.4px; 
+letter-spacing: 3.2px;
+}
+.history_timeline{
+	display: flex;
+}
+
+.history_years{
+	display: flex;
+	width: 800px;
+}

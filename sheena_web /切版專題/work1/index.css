@@ -1,0 +1,221 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&family=Noto+Serif+TC:wght@200..900&display=swap');
+
+/* 標籤基本樣式：盒模型、<img>、<a> */
+*,*::before, *::after{
+    box-sizing: border-box;
+}
+
+img{
+    vertical-align: middle;
+}
+
+a{  
+    color: var(--Primary-400);
+    text-underline-offset: 4px;
+    display: block;
+}
+
+a:hover{
+   color: var(--Primary-500)
+}
+
+/* 全域設定 */
+body {
+  font-family:"Noto Sans TC", sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.05em;
+  color: var(--Neutral-900);
+  background-color: #FFFFFF;
+}
+
+/* 顏色設定 */
+:root{
+    --Primary-100:#F5FEE7;
+    --Primary-200:#E8FEC5;
+    --Primary-300:#C0FA73;
+    --Primary-400:#57A203;
+    --primary-500:#477A11;
+
+    --Neutral-0:#FFFFFF;
+    --Neutral-100:#F8F9FA;
+    --Neutral-300:#DEE2E6;
+    --Neutral-600:#6C757D;
+    --Neutral-900:#212529;
+
+}
+
+/* 容器通用設定 */
+.container{
+    width: 856px;
+    margin: 0 auto;
+}
+/* 文字通用設定 */
+.h1{
+    font-weight: 700;
+    font-size: 40px;    
+    line-height: 1.2;
+}
+
+.h2{
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 1.2;
+}
+
+.h3{
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 1.2;
+}
+
+.h4{
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.h5{
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 1.2;
+}
+/* 顏色通用樣式 */
+.text-sm{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 1.5;
+}
+.text-md{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+}
+.text-Neutral-300{
+    color:var(--Neutral-300) ;
+}
+.text-Primary-400{
+    color:var(--Primary-400);
+}
+.text-Neutral-600{
+    color:var(--Neutral-600) ;
+}
+.Primary-white{
+    color:var(--Neutral-0);
+}
+.bg-Primary-100{
+   background-color: var(--Primary-100);
+}
+
+.bg-Neutral-100{
+   background-color: var(--Neutral-100);
+}
+/* 間距 */
+.mt-48{
+     margin-top: 48px;
+
+}
+.mt-64{
+    margin-top: 64px;
+}
+.mb-64{
+    margin-bottom: 64px;
+}
+.mb-48{
+    margin-bottom: 48px;
+}
+.mb-24{
+    margin-bottom: 24px;
+}
+.mb-16{
+    margin-bottom: 16px;
+}
+.mb-12{
+    margin-bottom: 12px;
+}
+.mb-4{
+    margin-bottom: 4px;
+}
+.mr-8{
+    margin-right: 8px;
+}
+
+.ml-8{
+    margin-left: 8px;
+}
+
+.p-32{
+    padding: 32px;
+}
+.py-64{
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+.py-8{
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+.px-110{
+    margin-left: 110px;
+    margin-right: 110px;
+}
+.pr-12px{
+    padding-right: 12px;
+}
+.pr-8{
+    padding-right: 8px;
+}
+.pt-48{
+    padding-bottom: 48px;
+}
+
+
+/* 切版 */
+
+.header{
+    background-image: url(https://raw.githubusercontent.com/hexschool/2022-web-layout-training/678322d89fc17661534a809395c8565e93deadbe/2025-week1/hero.png);
+    text-align: center;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 151px 0px;
+}
+
+.quote{
+    border-radius: 12px;
+    text-align: center;
+}
+
+.intro img{
+    width: 1076px;
+    margin-left: -110px;
+    margin-right: -110px;
+}
+.intro-line{
+    border-bottom: solid 1px var(--Neutral-300);
+    
+}
+.hisory-desc{
+    border-left: 1px solid var(--Neutral-900);
+    padding-left: 8px;
+}
+.hisory-list{
+    list-style-type: disc;
+    /* 想不透為什麼會內縮 待研究QQ */
+    padding-left: 24px;  
+}
+
+.concept-item{
+    border-left: 3px solid var(--Neutral-300);
+    padding-left: 12px;
+}
+
+.bi{
+    padding-right: 8px;
+    vertical-align: bottom;
+}
+
+.footer-text{
+    text-align: center;
+}
